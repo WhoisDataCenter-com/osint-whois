@@ -1,4 +1,4 @@
-# OSINT WHOIS API
+# OSINT WHOIS
 
 Access 66 WHOIS and domain intelligence API endpoints from WhoisDataCenter.
 
